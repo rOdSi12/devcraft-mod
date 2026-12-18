@@ -1,0 +1,15 @@
+{
+  "creativetab.devcraft": "DevCraft",
+  "block.devcraft.laptop": "Ноут с Авито",
+  "block.devcraft.while_loop_trap": "Ловушка while(true)",
+  "item.devcraft.coffee": "Крепкий кофе",
+  "item.devcraft.rubber_duck": "Резиновая уточка",
+  "item.devcraft.mechanical_keyboard": "Механическая клавиатура",
+  "item.devcraft.memory_leak": "Утечка памяти",
+  "item.devcraft.garbage_object": "Мусорный объект (512 MB)",
+  "item.devcraft.garbage_collector": "Garbage Collector",
+  "item.devcraft.flash_drive_empty": "Пустая флешка",
+  "item.devcraft.flash_drive_clean": "Флешка с чистым кодом",
+  "item.devcraft.flash_drive_buggy": "Флешка с говнокодом",
+  "item.devcraft.bsod_usb": "Флешка с обновлением Windows"
+}

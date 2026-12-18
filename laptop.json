@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "devcraft:block/laptop"
+    },
+    "facing=east": {
+      "model": "devcraft:block/laptop",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "devcraft:block/laptop",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "devcraft:block/laptop",
+      "y": 270
+    }
+  }
+}

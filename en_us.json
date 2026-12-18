@@ -1,0 +1,15 @@
+{
+  "creativetab.devcraft": "DevCraft",
+  "block.devcraft.laptop": "Used Laptop",
+  "block.devcraft.while_loop_trap": "while(true) Trap",
+  "item.devcraft.coffee": "Strong Coffee",
+  "item.devcraft.rubber_duck": "Rubber Duck",
+  "item.devcraft.mechanical_keyboard": "Mechanical Keyboard",
+  "item.devcraft.memory_leak": "Memory Leak",
+  "item.devcraft.garbage_object": "Garbage Object (512 MB)",
+  "item.devcraft.garbage_collector": "Garbage Collector",
+  "item.devcraft.flash_drive_empty": "Empty Flash Drive",
+  "item.devcraft.flash_drive_clean": "Clean Code Flash Drive",
+  "item.devcraft.flash_drive_buggy": "Buggy Code Flash Drive",
+  "item.devcraft.bsod_usb": "Windows Update Flash Drive"
+}

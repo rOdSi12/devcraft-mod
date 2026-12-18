@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "devcraft:block/while_loop_trap"
+    }
+  }
+}
